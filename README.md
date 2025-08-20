@@ -1,5 +1,3 @@
-# Online-E-Voting-System
-
 # 🗳️ Online E-Voting System
 
 An **Online E-Voting System** designed to provide a secure, transparent, and efficient way of conducting elections digitally.  
